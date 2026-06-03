@@ -1,0 +1,6 @@
+{
+  "name": "FitZone Dashboard",
+  "description": "Fitness Ecosystem Dashboard managing Gym, E-Commerce, and Fitness Marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
